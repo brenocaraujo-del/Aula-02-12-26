@@ -1,0 +1,13 @@
+Erros linha 6,7 HTML: Primeiro erro no codigo que recebi foi perceber que o JS não estava linkado no index.html 
+
+Erro linha 1 JS: a falta do async *
+Erro linha 2 JS: a falta do fecth *   
+Erro linha 2 JS: letras maiusculas indevidas "ID" *
+Erro linhas 2,10 JS: a falta dos awaits *  
+Erro linha 6 JS: precissa de uma let pra puxar o id necessario *                                                                                                                                                                                          
+Erro linha 7 JS: chaves desnecessarias *
+Erro linha 7 JS: falta exclamação antes de resposta *
+Erro linha 11 JS: falta dos parenteses na função json *
+Erro linha 12 JS: "titulo estava em portugues" *
+Erro linha 15 JS: o catch não esta definindo um erro *
+Erro linha 16 JS: veio com "console.error('Falha:', erro.message)" no lugar de message *
